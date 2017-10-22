@@ -16,6 +16,7 @@
   + `HomeFooter`
     + `OtherLinksNav`
     + `SocialMediaNav`
+    + `CopyrightBar`
 + State: `session`
 
 ## Session
@@ -26,7 +27,7 @@
 
 ## SideNav
 + `SideNav`
-  + Routes:
+  + Route:
     + `/notes`
     + `/notes/new`
     + `/notes/:id`
@@ -55,7 +56,7 @@
     + `NotesIndexItem`
       + State: `entities.notes[:noteId]`
       + Dispatch: `deleteNote`
-  + Routes:
+  + Route:
     + `/#/notes`
     + `/#/notes/:id`
     + `/#/notebooks/:notebookId/:noteId`
@@ -65,7 +66,7 @@
 
 ## NoteForm
 + `NoteFormContainer` + `NoteForm`
-  + Routes:
+  + Route:
     + `/#/notes/new`
     + `/#/notes/:id`
     + `/#/notebooks/:notebookId/:noteId`
@@ -74,21 +75,29 @@
   + Dispatch: `fetchNote`, `createNote`, `updateNote`, `createTag`, `createTagging`, `fetchNotebooks`, `fetchTags`
 
 ## NotebookForm (modal)
-+ `NotebookFormContainer` + `NotebookForm`
-  + state: `ui.forms`, `entities.notebooks` `errors.notebook`
-  + dispatch: `createNotebook`
++ `NotebookFormContainer` + `newAndDeleteForm`
+  + State: `ui.forms`, `entities.notebooks` `errors.notebook`
+  + Dispatch: `createNotebook`, `deleteNotebook`
 
 ## TagForm (modal)
-+ `TagFormContainer` + `TagForm`
-  + state: `ui.forms`, `entities.tags`, `errors.tag`
-  + dispatch: `createTag`
++ `TagFormContainer` + `newAndDeleteForm`
+  + State: `ui.forms`, `entities.tags`, `errors.tag`
+  + Dispatch: `createTag`, `createTag`
 
 ## NotebookMenu (modal)
-+ `NotebookIndexContainer` + `NotebookIndex`
++ `NotebookMenuContainer` + `SideMenu`
+  + Components:
+    + `MenuItem`
+    + State: `entities.notebook[:notebookId]`
+    + Dispatch: `deleteNotebook`
   + State: `ui.sidebars`, `entities.notebooks`
   + Dispatch: `fetchNotebooks`, `deleteNotebook`
 
 ## TagMenu (modal)
-+ `NotebookIndexContainer` + `NotebookIndex`
++ `TagMenuContainer` + `SideMenu`
+  + Components:
+    + `MenuItem`
+    + State: `entities.tags[:tagId]`
+    + Dispatch: `deleteTag`
   + State: `ui.sidebars`, `entities.tags`
   + Dispatch: `fetchTags`, `deleteTag`

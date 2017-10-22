@@ -119,7 +119,7 @@
     fullEditor: true/false,
     dropDowns: [notebookSelector],
     notesOrder: ["dateCreatedOldest", "dateCreatedNewest", "dateUpdatedOldest", "dateUpdatedNewest", "titleAsc", "titleDesc"],
-    forms: [notebook, tag],
+    forms: [newAndDeleteForm],
 
   }, //close ui
 
