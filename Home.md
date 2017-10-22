@@ -5,8 +5,8 @@ Welcome to the Eternote wiki!
 [Eternote Heroku]() (not yet available)
 
 + [MVP list](MPV-List)
-+ [Wireframes](wireframes)
-+ [Component Hierarchy](component-hierarchy)
-+ [Sample State](sample-state)
-+ [Routes](routes)
++ [Wireframes](Wireframes)
++ [Component Hierarchy](Component-Hierarchy)
++ [Sample State](Sample-State)
++ [Routes](Routes)
 + [Schema](DB_Schema)
