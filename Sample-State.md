@@ -119,6 +119,7 @@
     fullEditor: true/false,
     dropDowns: [notebookSelector],
     notesOrder: ["dateCreatedOldest", "dateCreatedNewest", "dateUpdatedOldest", "dateUpdatedNewest", "titleAsc", "titleDesc"],
+    forms: [notebook, tag],
 
   }, //close ui
 
@@ -126,7 +127,8 @@
 
     login: ["invalid username/password combination"],
     signup: ["password can't be blank"],
-
+    notebook: ["title must be unique"],
+    tag: ["tag already exists"],
   }
 
   session: {
