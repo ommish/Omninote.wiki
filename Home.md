@@ -1,8 +1,8 @@
 Welcome to the Eternote wiki!
 
-# Eternote Proposal
+# Omninote Proposal
 
-[Eternote Heroku]() (not yet available)
+[Omninote Heroku]() (not yet available)
 
 + [MVP list](https://github.com/ommish/Eternote/wiki/MVP-List)
 + [Wireframes](https://github.com/ommish/Eternote/wiki/Wireframes)
