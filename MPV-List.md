@@ -14,12 +14,12 @@ Eternote is a clone of Evernote, a web application for storing notes which can b
     - Smooth, bug-free navigation
     - Adequate and appropriate seeds to demonstrate the feature
 6. Tags
-Users can create, view (index and show), and edit tags, which they can apply to notes
-Adequate styling
-Smooth, bug-free navigation
-Adequate and appropriate seeds to demonstrate the feature
-Rich Text Editing
-Rich text editor provides basic styling options (eg. font style, font family, font size, color, lists, alignment) and accepts attachments
-Adequate styling
-Smooth, bug-free navigation
-Adequate and appropriate seeds to demonstrate the feature
+    - Users can create, view (index and show), and edit tags, which they can apply to notes
+    - Adequate styling
+    - Smooth, bug-free navigation
+    - Adequate and appropriate seeds to demonstrate the feature
+7. Rich Text Editing
+    - Rich text editor provides basic styling options (eg. font style, font family, font size, color, lists, alignment) and accepts attachments
+    - Adequate styling
+    - Smooth, bug-free navigation
+    - Adequate and appropriate seeds to demonstrate the feature
