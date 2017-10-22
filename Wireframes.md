@@ -1,24 +1,24 @@
 #Wireframes
 
 ## Homepage
-![homepage](Eternote/wiki_images/HomePage.jpg)
+![homepage](https://github.com/ommish/Eternote/blob/master/wiki_images/HomePage.jpg)
 
 
 ## SessionForm
-![sessionform](Eternote/wiki_images/SessionForm.jpg)
+![sessionform](https://github.com/ommish/Eternote/blob/master/wiki_images/SessionForm.jpg)
 
 
 ## NotesIndex + NoteForm
-![notesindex](Eternote/wiki_images/NotesIndex.jpg)
+![notesindex](https://github.com/ommish/Eternote/blob/master/wiki_images/NotesIndex.jpg)
 
 
 ## NoteForm (full screen)
-![noteform](Eternote/wiki_images/NoteForm-fullscreen.jpg)
+![noteform](https://github.com/ommish/Eternote/blob/master/wiki_images/NoteForm-fullscreen.jpg)
 
 
 ## SideMenu (notebooks and tags)
-![sidemenu](Eternote/wiki_images/SideMenu.jpg)
+![sidemenu](https://github.com/ommish/Eternote/blob/master/wiki_images/SideMenu.jpg)
 
 
 ## NewAndDeleteForm (notebooks and tags)
-![newanddeleteform](Eternote/wiki_images/NewAndDeleteForm.jpg)
+![newanddeleteform](https://github.com/ommish/Eternote/blob/master/wiki_images/NewAndDeleteForm.jpg)
