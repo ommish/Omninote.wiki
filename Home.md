@@ -4,9 +4,9 @@ Welcome to the Eternote wiki!
 
 [Eternote Heroku]() (not yet available)
 
-+ [MVP list](MPV-List)
-+ [Wireframes](Wireframes)
-+ [Component Hierarchy](Component-Hierarchy)
-+ [Sample State](Sample-State)
-+ [Routes](Routes)
-+ [Schema](DB_Schema)
++ [MVP list](https://github.com/ommish/Eternote/wiki/MVP-List)
++ [Wireframes](https://github.com/ommish/Eternote/wiki/Wireframes)
++ [Component Hierarchy](https://github.com/ommish/Eternote/wiki/Component-Hierarchy)
++ [Sample State](https://github.com/ommish/Eternote/wiki/Sample-State)
++ [Routes](https://github.com/ommish/Eternote/wiki/Routes)
++ [Schema](https://github.com/ommish/Eternote/wiki/DB-Schema)
