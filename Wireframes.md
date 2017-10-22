@@ -1,4 +1,4 @@
-#Wireframes
+# Wireframes
 
 ## Homepage
 ![homepage](https://github.com/ommish/Eternote/blob/master/wiki_images/HomePage.jpg)
