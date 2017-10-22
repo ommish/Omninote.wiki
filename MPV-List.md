@@ -10,10 +10,10 @@ Eternote is a clone of Evernote, a web application for storing notes which can b
     - Adequate and appropriate seeds to demonstrate the feature
 5. Notebooks
     - Users can create, view (index and show), and edit notebooks, which act as containers to organize their notes
-Adequate styling
-Smooth, bug-free navigation
-Adequate and appropriate seeds to demonstrate the feature
-Tags
+    - Adequate styling
+    - Smooth, bug-free navigation
+    - Adequate and appropriate seeds to demonstrate the feature
+6. Tags
 Users can create, view (index and show), and edit tags, which they can apply to notes
 Adequate styling
 Smooth, bug-free navigation
