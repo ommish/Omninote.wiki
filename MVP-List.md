@@ -1,5 +1,5 @@
 # MVP List
-Eternote is a clone of Evernote, a web application for storing notes which can be tagged and organized into notebooks.
+Omninote is a clone of Evernote, a web application for storing notes which can be tagged and organized into notebooks.
 1. New account creation, login, and guest/demo login
 2. A production README
 3. Hosting on Heroku
