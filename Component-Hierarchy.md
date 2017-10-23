@@ -92,7 +92,7 @@
 + Dispatch: `fetchTags`, `deleteTag`
 + Components:
   + `SideMenuItem`
-    + State: `entities.tags[:tagId]`
+    + State: `entities.tags[:tagId]`, `ui.sidebars`, `ui.forms`
     + Components:
       + `TagFormContainer` + `NewAndDeleteForm`
         + State: `ui.forms`, `ui.sidebars`, `entities.tags`, `errors.tag`
