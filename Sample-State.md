@@ -115,11 +115,11 @@
 
   ui: {
 
-    sideBars: [notebooks, tags],
+    sideBars: true/false,
     fullEditor: true/false,
-    dropDowns: [notebookSelector],
-    notesOrder: ["dateCreatedOldest", "dateCreatedNewest", "dateUpdatedOldest", "dateUpdatedNewest", "titleAsc", "titleDesc"],
-    forms: [NewAndDeleteForm],
+    notebookSelector: true/false
+    notesOrder: {"dateCreatedOldest": true/false, "dateCreatedNewest": true/false, "dateUpdatedOldest": true/false, "dateUpdatedNewest": true/false, "titleAsc": true/fase, "titleDesc": true/false},
+    NewAndDeleteForm: true/false
 
   }, //close ui
 
